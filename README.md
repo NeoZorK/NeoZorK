@@ -35,9 +35,15 @@ A quantum-inspired, wave-based framework for time series, developed independentl
 
 Mechanics, formulas and parameters stay private; the audit is public: **[explore the atlas →](https://neozork.github.io/qwc.html)**
 
+## Papers
+
+- **Phantom Mean Reversion: How Rolling Hedge Ratios Manufacture Profits in Pairs-Trading Backtests** (preprint, 2026).
+  [doi:10.5281/zenodo.24561375](https://doi.org/10.5281/zenodo.24561375). Shows that spread-change P&L with a rolling hedge
+  ratio books profits no trader can earn, and gives two checks that detect it (both in Monte-Neo).
+
 ## Open source
 
-- **[Monte-Neo](https://github.com/NeoZorK/Monte-Neo)** · MIT · PyPI · MCP registry. The independent verifier for trading strategies written by AI agents and humans: look-ahead bias, hidden costs, overfitting. CLI, GitHub Action, MCP server, signed certificates. *In development, not yet released: a phantom-profit check, planned alongside my first paper (not yet published).*
+- **[Monte-Neo](https://github.com/NeoZorK/Monte-Neo)** · MIT · PyPI · MCP registry. The independent verifier for trading strategies written by AI agents and humans: look-ahead bias, hidden costs, overfitting. CLI, GitHub Action, MCP server, signed certificates. v0.57.0 (November 2026) is the final feature release; maintenance mode.
 - **[Protocolith](https://github.com/Protocolith/protocolith)** (formerly ClaimBound Evidence) · Apache-2.0 · PyPI. Evidence cards for narrow public AI, ML and data claims: frozen protocol, hashed sources, exact status, claim boundary. Started 29 April 2026 as *OpenWave*, renamed ClaimBound on 1 May 2026 and Protocolith on 16 November 2026 (git history). Most public cards are single-operator, not independently reproduced, and the project says so.
 
 ## Research platforms
