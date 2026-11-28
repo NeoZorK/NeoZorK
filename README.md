@@ -37,6 +37,10 @@ Mechanics, formulas and parameters stay private; the audit is public: **[explore
 
 ## Papers
 
+- **The Alpha Readiness Level: A Calibrated Evidence Scale for Trading-Strategy Backtests** (preprint, 2026).
+  [doi:10.5281/zenodo.24630078](https://doi.org/10.5281/zenodo.24630078) · [data](https://doi.org/10.5281/zenodo.24629858) · [code](https://github.com/NeoZorK/Monte-Neo/tree/main/paper/arl-standard). Proposes ARL, a nine-level scale
+  that states how far the evidence behind a backtest has been taken, calibrated on cases with known truth, with a
+  pre-registered confirmatory run.
 - **Phantom Mean Reversion: How Rolling Hedge Ratios Manufacture Profits in Pairs-Trading Backtests** (preprint, 2026).
   [doi:10.5281/zenodo.24561375](https://doi.org/10.5281/zenodo.24561375). Shows that spread-change P&L with a rolling hedge
   ratio books profits no trader can earn, and gives two checks that detect it (both in Monte-Neo).
