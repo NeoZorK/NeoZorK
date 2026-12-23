@@ -57,7 +57,8 @@ Preprints, sole author. ORCID: [0009-0000-3773-5789](https://orcid.org/0009-0000
   [data](https://doi.org/10.5281/zenodo.24629858) · [code](https://github.com/NeoZorK/Monte-Neo/tree/main/paper/arl-standard).
   A nine-level scale for how far the evidence behind a backtest has been taken, calibrated on cases with known truth.
 - **Protocolith: Design and Tampering Evaluation of a Hash-Chained Ledger for Trial Records** (2026).
-  Zenodo [10.5281/zenodo.25124703](https://doi.org/10.5281/zenodo.25124703). Threat model and an exhaustive tampering
+  [SSRN](https://ssrn.com/abstract=7816383) · SSRN DOI [10.2139/ssrn.7816383](https://doi.org/10.2139/ssrn.7816383) · Zenodo [10.5281/zenodo.25124703](https://doi.org/10.5281/zenodo.25124703).
+  Threat model and an exhaustive tampering
   evaluation of release 0.7.0; a 2,001-entry ledger verifies in 0.13 s.
 
 ## How I work
