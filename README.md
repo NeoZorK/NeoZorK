@@ -70,14 +70,20 @@ Preprints, sole author. ORCID: [0009-0000-3773-5789](https://orcid.org/0009-0000
 
 ## NeoZorK Lab
 
-My independent R&D lab. Both projects below are **proprietary**: no source code is published, and details are
-available under NDA. The audits and the claims are public.
+My independent R&D lab. **QWC** is an open research record since December 2026. **Canonis** is **proprietary**: its
+source code is not published, and details are available under NDA.
 
-- **QWC research lab** · proprietary. A wave-based analytical framework for time series, developed and audited first
-  on financial markets: 26 named laws, 5 axioms, 27 pre-registered, hash-frozen experiments and 46 logged findings.
-  One threshold-transfer result (34.2 % of 237 source-to-target pairs usable, against 19.8 % for a range check)
-  replicated twice, a blind third run inconclusive; 28+ negative or parity outcomes published, not hidden. Manuscripts
-  in preparation. **[Evidence atlas →](https://neozork.github.io/qwc.html)**
+- **[Quantum Wave Core (QWC)](https://github.com/Protocolith/qwc-open-research)** · Apache-2.0, texts CC BY 4.0. A
+  wave-inspired framework that describes a time series by a measured distribution instead of an assumed formula. Open:
+  library, HTTP service, experiment scripts, protocols and 91 result records, failures included
+  ([archive](https://doi.org/10.5281/zenodo.25560531)). My first-generation engine is
+  [not included](https://github.com/Protocolith/qwc-open-research/blob/main/AUTHORSHIP.md).
+  An unmodified alarm threshold stayed usable on 34.2 % of 237 source-to-target pairs, against 19.8 % for a range check;
+  the stricter criterion fixed in advance was not met, so the verdict is partial. All runs are my own, with no
+  independent replication yet. Preprints, not peer reviewed:
+  [method and limits](https://doi.org/10.5281/zenodo.25560500) ·
+  [threshold transfer](https://doi.org/10.5281/zenodo.25560516) ·
+  [what did not survive](https://doi.org/10.5281/zenodo.25560523). **[Evidence atlas →](https://neozork.github.io/qwc.html)**
 - **Canonis** · proprietary, pre-alpha, my current main project. A local-first, deterministic engine for evidence-bound
   knowledge and AI-assisted engineering: claims as content-addressed objects in a typed graph, immutable snapshots, AI
   agents that may propose but never commit, a local code generator whose scripts count only after they have run on
