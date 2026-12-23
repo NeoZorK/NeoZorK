@@ -40,7 +40,7 @@ negative results.
 
 | Project | What it is | Release |
 |---|---|---|
-| **[Monte-Neo](https://github.com/NeoZorK/Monte-Neo)** · MIT | Independent verifier for trading strategies written by AI agents and humans: look-ahead probes, cost and execution-delay models, deflated Sharpe, probability of backtest overfitting, random-walk null test, signed reproducible certificates. CLI, GitHub Action, MCP server and a Claude Code plugin. | [PyPI 0.60.0](https://pypi.org/project/monte-neo/) · 60 releases |
+| **[Monte-Neo](https://github.com/NeoZorK/Monte-Neo)** · MIT | Independent verifier for trading strategies written by AI agents and humans: look-ahead probes, cost and execution-delay models, deflated Sharpe, probability of backtest overfitting, random-walk null test, signed reproducible certificates. CLI, GitHub Action, MCP server and a Claude Code plugin. | [PyPI 0.60.1](https://pypi.org/project/monte-neo/) · 61 releases |
 | **[Protocolith](https://github.com/Protocolith/protocolith)** · Apache-2.0 | Hash-chained ledger for trial records: frozen protocol, hashed sources, honest result status, verifiable by any reader. Formerly ClaimBound Evidence. | [PyPI 0.7.0](https://pypi.org/project/protocolith/) |
 | **[Trading Strategy Registry](https://github.com/Protocolith/trading-strategy-registry)** · MIT | Open catalog of 169 trading strategies with full code; each one re-runs from public data with one command. Verdicts as they came out: 6 pass with warnings, 61 rejected, 102 need more evidence. Not investment advice. | one command per strategy |
 
