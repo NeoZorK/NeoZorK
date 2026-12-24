@@ -2,10 +2,10 @@
 
 # Rostyslav Shcherbyna · NeoZorK
 
-**AI Engineering Lead**<br>
+**AI Engineering Lead · Quantitative Architect, Researcher & Developer**<br>
 LLM agents · custom MCP servers · evaluation & inference economics · 15+ years of trading systems
 
-[**LinkedIn**](https://www.linkedin.com/in/rostyslav-sh-) · [neozork.github.io](https://neozork.github.io) · [ORCID 0009-0000-3773-5789](https://orcid.org/0009-0000-3773-5789) · [Zenodo](https://doi.org/10.5281/zenodo.23479894) · [SSRN papers](#papers) · [Strategy catalog](https://github.com/Protocolith/trading-strategy-registry)
+[**LinkedIn**](https://www.linkedin.com/in/rostyslav-sh-) · [neozork.github.io](https://neozork.github.io) · [ORCID 0009-0000-3773-5789](https://orcid.org/0009-0000-3773-5789) · [Zenodo](https://doi.org/10.5281/zenodo.23479894) · [Publications](https://neozork.github.io/publications.html) · [Strategy catalog](https://github.com/Protocolith/trading-strategy-registry)
 
 *I build software by directing AI coding agents, and I measure whether what they deliver is real.*
 
@@ -46,7 +46,8 @@ negative results.
 
 ## Papers
 
-Preprints, sole author. ORCID: [0009-0000-3773-5789](https://orcid.org/0009-0000-3773-5789).
+Preprints, sole author, not peer reviewed. Full list with BibTeX: [neozork.github.io/publications](https://neozork.github.io/publications.html).
+ORCID: [0009-0000-3773-5789](https://orcid.org/0009-0000-3773-5789).
 
 - **Phantom Mean Reversion: How Rolling Hedge Ratios Manufacture Profits in Pairs-Trading Backtests** (2026).
   [SSRN](https://ssrn.com/abstract=7757379) · SSRN DOI [10.2139/ssrn.7757379](https://doi.org/10.2139/ssrn.7757379) · Zenodo [10.5281/zenodo.24561375](https://doi.org/10.5281/zenodo.24561375).
@@ -60,6 +61,15 @@ Preprints, sole author. ORCID: [0009-0000-3773-5789](https://orcid.org/0009-0000
   [SSRN](https://ssrn.com/abstract=7816383) · SSRN DOI [10.2139/ssrn.7816383](https://doi.org/10.2139/ssrn.7816383) · Zenodo [10.5281/zenodo.25124703](https://doi.org/10.5281/zenodo.25124703).
   Threat model and an exhaustive tampering
   evaluation of release 0.7.0; a 2,001-entry ledger verifies in 0.13 s.
+- **Measure First, Claim Second: A Distribution-Based Instrument for Time Series and Its Limits** (2026).
+  Zenodo [10.5281/zenodo.25560500](https://doi.org/10.5281/zenodo.25560500) · [code and records](https://github.com/Protocolith/qwc-open-research).
+  The Quantum Wave Core method and the limits its own tests put on it.
+- **One Alarm Threshold, Many Sensors: Scale-Free Shape Comparison with Label-Free Abstention** (2026).
+  Zenodo [10.5281/zenodo.25560516](https://doi.org/10.5281/zenodo.25560516) · [code and records](https://github.com/Protocolith/qwc-open-research).
+  An unmodified threshold stayed usable on 34.2% of 237 pairs, against 19.8% for a range check; the preregistered superiority criterion was not met.
+- **What Did Not Survive: Failed Tests, Corrections and Lost Data in a One-Person Research Project on Time Series** (2026).
+  Zenodo [10.5281/zenodo.25560523](https://doi.org/10.5281/zenodo.25560523) · [code and records](https://github.com/Protocolith/qwc-open-research).
+  The negative results of the QWC programme, reported in full.
 
 ## How I work
 
