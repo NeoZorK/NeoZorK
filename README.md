@@ -95,10 +95,10 @@ source code is not published, and details are available under NDA.
   [method and limits](https://doi.org/10.5281/zenodo.25560500) ·
   [threshold transfer](https://doi.org/10.5281/zenodo.25560516) ·
   [what did not survive](https://doi.org/10.5281/zenodo.25560523). **[Evidence atlas →](https://neozork.github.io/qwc.html)**
-- **Canonis** · proprietary, pre-alpha, my current main project. A local-first, deterministic engine for evidence-bound
-  knowledge and AI-assisted engineering: claims as content-addressed objects in a typed graph, immutable snapshots, AI
-  agents that may propose but never commit, a local code generator whose scripts count only after they have run on
-  their tests. Ships as one signed, self-contained offline binary (C++20, Swift, Apple Metal).
+- **Canonis** · proprietary, pre-alpha, my current main project. A library of many small, checked skills instead of one
+  large neural network: a small network picks the skills that fit a question, each one runs, the steps are checked, and
+  the system answers exactly or refuses. It is narrow and does not replace a large language model. It began as the
+  Scientific Knowledge Engine; today it is a different product. No public release and no outside test yet.
   **[Platforms →](https://neozork.github.io/platforms.html)**
 
 ## Not to be confused with
